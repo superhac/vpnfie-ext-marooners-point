@@ -4,7 +4,7 @@
   "version": "0.2.0",
   "requires_platform": 1,
   "author": "superhac",
-  "source": "https://github.com/superhac/marooners-point",
-  "home": "https://github.com/superhac/marooners-point",
+  "source": "https://github.com/superhac/vpnfie-ext-marooners-point",
+  "home": "https://github.com/superhac/vpnfie-ext-marooners-point",
   "capabilities": ["ui:mount", "config:own", "net:outbound", "proc:spawn"]
 }
