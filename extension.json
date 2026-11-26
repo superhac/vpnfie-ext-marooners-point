@@ -1,0 +1,10 @@
+{
+  "name": "marooners_point",
+  "display_name": "Marooner's Point",
+  "version": "0.2.0",
+  "requires_platform": 1,
+  "author": "superhac",
+  "source": "https://github.com/superhac/marooners-point",
+  "home": "https://github.com/superhac/marooners-point",
+  "capabilities": ["ui:mount", "config:own", "net:outbound", "proc:spawn"]
+}
